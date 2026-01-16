@@ -1,0 +1,6 @@
+# Ignore virtual environment (we don’t need it on GitHub)
+venv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
